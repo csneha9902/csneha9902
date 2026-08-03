@@ -36,7 +36,7 @@ I'm an AI/ML undergrad building systems that sit at the intersection of retrieva
 <tr>
 <td width="50%">
 
-**🔍 [RAGBench](https://github.com/csneha9902/ragbench.git)**
+**🔍 [RAGBench](https://github.com/csneha9902/ragbench)**
 Hybrid retrieval RAG system — BM25 + dense retrieval with Reciprocal Rank Fusion.
 `ChromaDB` `LangChain` `Ragas`
 📊 88% Context Precision · 94% Faithfulness
@@ -44,7 +44,7 @@ Hybrid retrieval RAG system — BM25 + dense retrieval with Reciprocal Rank Fusi
 </td>
 <td width="50%">
 
-**🧠 [Cognitive Health Monitoring (SNN)](https://github.com/csneha9902/major-project-SNN.git)**
+**🧠 [Cognitive Health Monitoring (SNN)](https://github.com/csneha9902/major-project-SNN)**
 Neuromorphic classification system using spiking neural nets + adaptive Q-learning task optimizer.
 `SpikingJelly` `DSP Pipeline`
 📊 92.4% Accuracy · 0.95 AUC
@@ -54,14 +54,14 @@ Neuromorphic classification system using spiking neural nets + adaptive Q-learni
 <tr>
 <td width="50%">
 
-**🎙️ [VocAlign](https://github.com/csneha9902/vocalign.git)**
+**🎙️ [VocAlign](https://github.com/csneha9902/vocalign)**
 Real-time multi-speaker diarization and translation desktop app.
 `Tauri` `React` `FastAPI` `Pyannote/NeMo/SpeechBrain`
 
 </td>
 <td width="50%">
 
-**💰 [LifeOS](https://github.com/csneha9902/lifeos.git)**
+**💰 [LifeOS](https://github.com/csneha9902/lifeos)**
 Rule-based financial behavior analyzer with 3D RPG-archetype avatar rendering.
 `React Three Fiber` `FastAPI` `pdfplumber`
 
@@ -75,8 +75,8 @@ Rule-based financial behavior analyzer with 3D RPG-archetype avatar rendering.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+<img src="https://github-readme-stats-rho-hazel-n86unphq9i.vercel.app/api?username=csneha9902&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+<img src="https://github-readme-stats-rho-hazel-n86unphq9i.vercel.app/api/top-langs/?username=csneha9902&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 
 </div>
 
@@ -87,6 +87,8 @@ Rule-based financial behavior analyzer with 3D RPG-archetype avatar rendering.
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/csneha99021/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:csneha912@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+
+</div>/img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:csneha912@gmail.com)
 
 </div>
